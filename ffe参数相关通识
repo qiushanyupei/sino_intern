@@ -1,0 +1,4 @@
+- **CTLE**：Continuous-Time Linear Equalizer / Continuous-Time Linear Equalization，连续时间线性均衡器 / 连续时间线性均衡（**模拟连续时间线性均衡，靠频域补偿信道带来的高频损耗；它本身没有记忆判断，是 “按频率放大 / 衰减”，所以高频抬升、低频压低。**因为高频损耗大，持续时间短，低频损耗小，持续时间长）
+- **DFE**：Decision Feedback Equalizer / Decision Feedback Equalization，判决反馈均衡器 / 判决反馈均衡（通过前几个bit来根据算法抵消后面bit的码间干扰）
+- **FFE**：Feed-Forward Equalizer / Feed-Forward Equalization，前馈均衡器 / 前馈均衡（发送端常叫预加重 / 去加重）
+ffe调参分两种，一种是增强高频信号，一种是衰减低频信号

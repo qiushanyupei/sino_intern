@@ -1,3 +1,5 @@
+相关需要的文件在/home/super/kp下
+
 相关概念：
 CPU socket是一个物理CPU
 NUMA（Non-Uniform Memory Access）：CPU核心访问其他其他CPU核心插槽上的内存，是通过总线跨过CPU，然后再访问内存

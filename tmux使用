@@ -7,3 +7,6 @@ ctrl+B+D退出
 **-t**：是 target 的缩写，**指定目标对象**
 tmux detach可以暂时退出
 exit可以直接杀掉当前session
+
+杀死除了当前tmux session外的其他session
+tmux kill-session -a

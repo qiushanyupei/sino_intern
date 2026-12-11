@@ -26,3 +26,6 @@ exit
 show sfp
 
 show port statistics
+
+
+ssh 10.96.70.3 "sensors"

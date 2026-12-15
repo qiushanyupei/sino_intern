@@ -106,7 +106,7 @@ APN(access point name)：通常也是通讯协议中的字段
 ## LACCI（LAC+CI 组合，2G/3G 位置信息）- LAC：**Location Area Code，位置区码**（2G/3G，16bit，0~65535）- CI：**Cell Identity，小区标识**
 用于按地理位置分区对流量做处理
 ## MSISDN**全称：Mobile Subscriber ISDN（Integrated Services Digital Network，综合业务数字网） Number，移动用户 ISDN 号，就是手机号**
-## 5GSD:5G Service Delivery，即“5G业务交付”。
+## 5GSD:5G Slice Differentiator（5G切片区分符），区分符常被意译为标识
 **S-NSSAI：Single Network Slice Selection Assistance Information，单个网络切片选择辅助信息，工程上简称 5GSD**，也算是一种可以流筛的字段
 IFG：**Inter-Frame Gap**（帧间隙，以太网帧与帧之间的间隔，网络测试仪 / 400G 仪表常用指标）
 # LLB：Local Loopback（本地芯片环回）
@@ -123,7 +123,7 @@ SCP：**System Control Processor**，系统控制处理器
 ### SOD（实际是 SODIMM，口语简写 SOD）**全称：Small Outline Dual In-line Memory Module**
 **Serial Presence Detect**中文：串行存在检测。就是读取内存条上那颗小 EEPROM 芯片，存着内存容量、频率、时序、电压等参数，开机 BIOS 读取它来自动配置内存。
 ETSI：European Telecommunications Standards Institute（欧洲电信标准协会）
-**SUPI**: **Subscription Permanent Identifier**，订阅永久标识（对应 4G IMSI，用户卡 / 签约身份）
+**SUPI**: **Subscription Permanent Identifier**，订阅永久标识（对应 4G IMSI，用户卡 / 签约身份）,就是SIM卡的唯一标识
 **PEI**: **Permanent Equipment Identifier**，永久设备标识（对应 4G IMEI，终端硬件身份）
 TEID = Tunnel Endpoint Identifier，**隧道端点标识符**是5G/4G 用户面 GTP 隧道里，用来区分**这条 GTP 包属于哪个用户隧道**
 AH	Authentication Header	认证头	为 IP 报文提供数据完整性、数据源认证等安全保护
@@ -173,3 +173,4 @@ SGW = Serving Gateway（服务网关）。它是 LTE（4G）核心网 EPC（Evol
 TBCD = Telephony Binary Coded Decimal（电信二进制编码十进制）。它是一种用于电信领域的数字编码方式，常用于 IMSI、IMEI、电话号码等信息的存储和传输。用4bit存储一个十进制数字
 GPSI(Generic Public Subscription Identifier)（通用公共用户标识）：通常可以理解为手机号
 CI 的英文全称是：Cell Identity，中文叫小区标识
+SIM 的英文全称是：Subscriber Identity Module中文名称：用户身份识别模块，通常指 SIM 卡。

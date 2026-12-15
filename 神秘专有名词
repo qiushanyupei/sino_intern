@@ -143,3 +143,4 @@ SGMII 是一种接口标准（Serial Gigabit Media Independent Interface，串�
 SM4：一个经过多轮对称加密的加密算法（双方共用同一组密钥）
 PEI：Permanent Equipment Identifier，永久设备标识。
 DNN 的英文全称是：Data Network Name，中文叫数据网络名称
+大端序（网络序一般采用这种形式）:高位字节先传输，低位字节后传输。小端序反之。两种顺序各有自己的优势

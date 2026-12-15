@@ -170,3 +170,4 @@ RTP：Real-time Transport Protocol，实时传输协议，用于传输实时音�
 RTCP：Real-time Transport Control Protocol，实时传输控制协议。主要用于对 RTP 数据传输进行监控和控制
 SUPI 的英文全称是 Subscription Permanent Identifier，中文通常译为用户永久标识符，是5G专属
 SGW = Serving Gateway（服务网关）。它是 LTE（4G）核心网 EPC（Evolved Packet Core，演进分组核心网）中的一个重要网元。是 4G 核心网中负责用户数据转发的一个中间网关。
+TBCD = Telephony Binary Coded Decimal（电信二进制编码十进制）。它是一种用于电信领域的数字编码方式，常用于 IMSI、IMEI、电话号码等信息的存储和传输。用4bit存储一个十进制数字

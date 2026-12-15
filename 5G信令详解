@@ -54,5 +54,5 @@ S6a：MME ↔ HSS，Diameter（协议名称），SCTP 端口 **3868****HSS**：H
 ARP（Allocation and Retention Priority，分配保留优先级）
 在 4G 里原本是 MME 分配 EBI；5G NSA 架构下，由 AMF 承接这个分配功能，SMF 调用这个`assign-ebi`接口向 AMF 申领 EBI；
 一个 EBI 对应一条 EPS 承载，用来区分不同 QoS、不同业务的数据流，保证 QoS 调度、数据包转发
-TEID = Tunnel Endpoint Identifier，中文通常叫作隧道端点标识符。它是 GTP 协议中的一个重要字段，用来标识 GTP 隧道的端点。可以简单理解为：移动通信网络中，不同用户或会话的数据通过 GTP 隧道传输，TEID 用来区分这些隧道。
+TEID = Tunnel Endpoint Identifier，中文通常叫作隧道端点标识符。它是 GTP 协议中的一个重要字段，用来标识 GTP 隧道的端点。可以简单理解为：移动通信网络中，不同用户或会话的数据通过 GTP 隧道传输，TEID 用来区分这些隧道。TEID本质上类似IP，只不过只在GTP隧道场景下用于定位
 通常是通过TEID+目的ip来确定信令接收端的隧道端点（首个报文给出目的ip+TEID，记录成表，然后发送其余报文时会根据记录好的表信息来匹配对应协议）（GTP-C、GTP-U报文都有各自的TEID，各不关联，好像是读取GTP-C的其他信息来确定GTP-U的TEID+ip）

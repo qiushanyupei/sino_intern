@@ -141,3 +141,4 @@ yt9215主要也是负责二层转发,但是性能更强大
 ctc的交换芯片主要负责物理层信号收发
 SGMII 是一种接口标准（Serial Gigabit Media Independent Interface，串行千兆媒体独立接口）。它主要用于连接以太网 MAC 和 PHY 芯片，让 MAC 和 PHY 之间能够传输以太网数据。
 SM4：一个经过多轮对称加密的加密算法（双方共用同一组密钥）
+PEI：Permanent Equipment Identifier，永久设备标识。

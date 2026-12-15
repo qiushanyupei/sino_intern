@@ -101,13 +101,25 @@ CS规则：Class Selector（CS，类别选择器，DSCP(**全称：Differentiate
 # SNI 信息规则**英文全称：Server Name Indication**服务器名称指认，是IP头部的一个字段
 # IMSI**英文全称：International Mobile Subscriber Identity**中文：**国际移动用户识别码**
 IMSI 是**运营商给手机 SIM 卡分配的唯一身份编号**，相当于 SIM 卡的 “身份证号”，存放在 SIM 卡内部。
-APN(access point name)：通常也是通讯协议中的字段
+APN(access point name)：通常也是通讯协议中的字段。每个运营商有自己的一套APN，通常内置于对应SIM卡，或者在某些场景下下发给用户终端
 ##  IMEI**全称：International Mobile Station Equipment Identity，国际移动设备识别码（手机串号）**- 含义：**终端硬件设备身份证**，烧录在手机 / 模组硬件里；IMSI 是 SIM 卡身份，IMEI 是设备身份。
-## LACCI（LAC+CI 组合，2G/3G 位置信息）- LAC：**Location Area Code，位置区码**（2G/3G，16bit，0~65535）- CI：**Cell Identity，小区标识**
+## LACCI（LAC+CI 组合，2G/3G 位置信息）- LAC：**Location Area Code，位置区码**（2G/3G，16bit，0~65535）- CI：**Cell Identity，小区标识**(这些码都是数字)
 用于按地理位置分区对流量做处理
 ## MSISDN**全称：Mobile Subscriber ISDN（Integrated Services Digital Network，综合业务数字网） Number，移动用户 ISDN 号，就是手机号**
 ## 5GSD:5G Slice Differentiator（5G切片区分符），区分符常被意译为标识
-**S-NSSAI：Single Network Slice Selection Assistance Information，单个网络切片选择辅助信息，工程上简称 5GSD**，也算是一种可以流筛的字段
+**S-NSSAI：Single Network Slice Selection Assistance Information，单个网络切片选择辅助信息，工程上简称 5GSD**，也算是一种可以流筛的字段。
+S-NSSAI主要分为SST	Slice/Service Type	切片/业务类型（网络切片提供的服务）；和SD
+如SST 十进制值	类型	含义
+1	eMBB	增强型移动宽带
+2	URLLC	超高可靠低时延通信
+3	MIoT	海量物联网通信
+4	V2X	车联网相关通信
+5	HMTC	高性能机器类型通信
+SD	Slice Differentiator	切片区分标识
+网络切片	SST	SD	用途
+切片 A	1	000001	普通用户宽带业务
+切片 B	1	000002	企业专用宽带业务
+切片 C	1	000003	视频业务专用切片
 IFG：**Inter-Frame Gap**（帧间隙，以太网帧与帧之间的间隔，网络测试仪 / 400G 仪表常用指标）
 # LLB：Local Loopback（本地芯片环回）
 Rx Acterna 帧：**板卡收到了来自 Acterna 测试仪发出的专用测试帧**是一家公司所特殊定制的帧

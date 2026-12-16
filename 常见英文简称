@@ -187,3 +187,15 @@ GPSI(Generic Public Subscription Identifier)（通用公共用户标识）：通
 CI 的英文全称是：Cell Identity，中文叫小区标识
 SIM 的英文全称是：Subscriber Identity Module中文名称：用户身份识别模块，通常指 SIM 卡。
 BMC 的英文全称是 Baseboard Management Controller，中文通常称为基板管理控制器。它是一种独立的硬件管理控制器，主要用于服务器或网络设备的带外管理（Out-of-Band Management）。BMC有独立的CPU，通过硬件总线直接管理其他硬件设备，独立于设备主CPU工作
+MQTT（Message Queuing Telemetry Transport，消息队列遥测传输协议）是一种轻量级的消息通信协议，主要用于物联网（IoT）、设备通信、实时数据传输等场景
+MQTT 采用的是一种叫作 发布/订阅（Publish/Subscribe） 的通信模式。
+它主要有三个角色：
+1. Publisher（发布者）：负责发送消息。
+2. Broker（消息代理）：负责接收、转发消息。
+3. Subscriber（订阅者）：负责接收自己感兴趣的消息。
+举例来说：通信过程：
+1. 交换机作为 Publisher，向 MQTT Broker 发布 CPU 使用率。
+2. Broker 接收到消息。
+3. 监控平台作为 Subscriber，提前订阅了交换机 CPU 使用率对应的 Topic。
+4. Broker 将消息转发给监控平台。
+5. 监控平台收到数据，更新 CPU 使用率。

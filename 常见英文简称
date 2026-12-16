@@ -186,3 +186,4 @@ TBCD = Telephony Binary Coded Decimal（电信二进制编码十进制）。它�
 GPSI(Generic Public Subscription Identifier)（通用公共用户标识）：通常可以理解为手机号
 CI 的英文全称是：Cell Identity，中文叫小区标识
 SIM 的英文全称是：Subscriber Identity Module中文名称：用户身份识别模块，通常指 SIM 卡。
+BMC 的英文全称是 Baseboard Management Controller，中文通常称为基板管理控制器。它是一种独立的硬件管理控制器，主要用于服务器或网络设备的带外管理（Out-of-Band Management）。BMC有独立的CPU，通过硬件总线直接管理其他硬件设备，独立于设备主CPU工作

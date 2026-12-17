@@ -1,0 +1,31 @@
+在 LTE/EPC（4G 核心网）架构中，3GPP 为不同网元之间的接口定义了不同名称，例如：
+接口名称	      连接的网元	       主要作用
+S1-MME	       eNodeB ↔ MME	   控制面信令（eNodeB	Evolved Node B	演进型基站）
+S1-U	        eNodeB ↔ S-GW	   用户面数据（S-GW	Serving Gateway	服务网关,转发手机与外部网络之间的用户数据。）
+S3	          MME ↔ SGSN	     3G/4G 之间的移动性管理(SGSN	Serving GPRS Support Node	服务 GPRS 支持节点)
+S4	          SGSN ↔ S-GW	     用户面传输及相关控制
+S5/S8	        S-GW ↔ P-GW	     用户面传输及承载管理(P-GW	Packet Data Network Gateway	分组数据网络网关)
+S6a	          MME ↔ HSS	       用户签约信息、鉴权数据交互(HSS	Home Subscriber Server	归属用户服务器)
+S11	          MME ↔ S-GW	     承载管理控制信令
+
+SGSN主要属于 2G/3G 分组核心网。主要负责：
+- 管理用户在分组域中的移动性。
+- 跟踪用户所在位置。
+- 管理用户分组数据业务连接。
+- 与 GGSN 等网元配合转发用户数据。
+- 支持 3G/4G 网络之间的互通。
+
+P-GW:它是手机接入外部数据网络的重要出口。
+主要负责：
+- 将运营商内部网络连接到互联网或其他 PDN（Packet Data Network，分组数据网络）。
+- 为用户分配 IP 地址。
+- 执行部分策略控制和计费相关功能。
+- 对用户数据进行转发。
+
+HSS可以理解成运营商的用户信息数据库。
+主要保存：
+- 用户身份信息。
+- 用户签约信息。
+- 用户允许使用的业务。
+- 鉴权相关数据。
+- 用户相关的网络配置。

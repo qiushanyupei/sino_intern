@@ -199,3 +199,4 @@ MQTT 采用的是一种叫作 发布/订阅（Publish/Subscribe） 的通信模�
 3. 监控平台作为 Subscriber，提前订阅了交换机 CPU 使用率对应的 Topic。
 4. Broker 将消息转发给监控平台。
 5. 监控平台收到数据，更新 CPU 使用率。
+VoIP:Voice over Internet Protocol 互联网电话

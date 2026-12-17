@@ -201,3 +201,5 @@ MQTT 采用的是一种叫作 发布/订阅（Publish/Subscribe） 的通信模�
 5. 监控平台收到数据，更新 CPU 使用率。
 VoIP:Voice over Internet Protocol 互联网电话
 RAID（Redundant Array of Independent Disks，独立磁盘冗余阵列）本质上是：将多块物理硬盘按照一定的规则组合起来，对外提供一个或多个逻辑磁盘。可以把 RAID 理解成一种磁盘虚拟化技术。它不是一块真实的硬盘，而是对多块物理硬盘进行统一管理后形成的逻辑存储设备。冗余的含义是：会在物理上的多个磁盘上通过镜像等方式保存冗余信息，提高数据可靠性。这里的Array是指按一定顺序组织、可通过位置编号访问的一组元素，重点是已经成为一个整体，成为一组了
+FTTH 全称：Fiber To The Home。中文：光纤到户。
+SDH 全称：Synchronous Digital Hierarchy。中文：同步数字体系。它的核心思想是：通过统一的时钟同步机制，将不同速率的数字信号组织成标准化的帧结构，然后通过光纤进行传输。

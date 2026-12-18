@@ -64,3 +64,4 @@ OLP 光线路保护英文全称：Optical Line Protection
 一般重要通讯线路都会有主用光纤或备用光纤，OLP负责在主用线路故障时自动切换到备用线路，条件允许时恢复主用线路
 
 DCI(Data Center Interconnect)中文：数据中心互联。它主要用于连接不同的数据中心。
+GPON英文全称：Gigabit-capable（就是最大能承载GB传输速率的） Passive Optical Network中文：吉比特无源光网络。它是一种光纤接入技术，主要用于运营商将光纤宽带接入家庭和企业。分成运营商机房端、企业端/个人端（光猫）、中间连接光纤

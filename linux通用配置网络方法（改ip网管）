@@ -1,3 +1,8 @@
 用nmcli device status确定网络状态
 然后用nmtui进入GUI配置界面，添加的device名称和mac需要和ip a里面的对应上。Profile name随意
 然后配置Addresses和Gateway
+配完需要如下重启网口才能生效
+```
+sudo nmcli connection down eth1
+sudo nmcli connection up eth1
+```

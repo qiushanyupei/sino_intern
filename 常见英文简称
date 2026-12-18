@@ -209,3 +209,16 @@ NB-IoT。英文全称：Narrowband Internet of Things。中文：窄带物联网
 - 广覆盖：适合地下室、管道等信号覆盖要求较高的场景。
 - 低速率：主要传输少量数据。
 - 海量连接：适合大量物联网设备同时接入。
+LLC	Logical Link Control	逻辑链路控制.是 IEEE 802.2 定义的数据链路层子层，主要作用是：
+- 为上层协议提供统一的链路层接口。
+- 标识上层使用的协议。
+- 提供一定的链路控制功能。
+LLC 报头通常由三个字段组成：
+字段	含义	长度
+DSAP	目的服务访问点	1 Byte
+SSAP	源服务访问点	1 Byte
+Control	控制字段	1 Byte
+SNAP(Subnetwork Access Protocol	子网接入协议),可以理解为 LLC 的一种扩展机制为什么需要 SNAP？因为 LLC 中的 DSAP、SSAP 都只有 1 Byte，能够标识的协议数量有限。SNAP 在 LLC 报头后面增加了 5 Byte：
+字段	含义	长度
+OUI	组织唯一标识符	3 Byte
+Protocol ID	协议标识符	2 Byte

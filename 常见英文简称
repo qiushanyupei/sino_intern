@@ -222,3 +222,4 @@ SNAP(Subnetwork Access Protocol	子网接入协议),可以理解为 LLC 的一�
 字段	含义	长度
 OUI	组织唯一标识符	3 Byte
 Protocol ID	协议标识符	2 Byte
+MTBF:平均故障间隔时间（Mean Time Between Failures）

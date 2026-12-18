@@ -13,6 +13,8 @@
 - 路由设备转发能力强。
 - 对网络可靠性要求高。
 
+骨干网包含OTN（Optical Transport Network中文：光传送网。）
+
 省网：主要承担省内范围的流量汇聚和转发。
 它主要负责：
 - 汇聚省内各地市的互联网流量。
@@ -58,3 +60,7 @@ ONU 全称：Optical Network Unit中文名称：光网络单元。ONU 通常部�
 PTN 全称：Packet Transport Network。中文名称：分组传送网。它是一种以分组交换为基础的通信传输网络。它的核心作用是：把不同地点的网络设备连接起来组成一条专线，为不同业务提供可靠的传输通道。
 
 MSTP 全称：Multi-Service Transport Platform。中文名称：多业务传送平台。它是基于 SDH 技术发展起来的一种多业务传输平台。它主要解决的问题是：如何在同一套传输网络中承载不同类型的业务。
+OLP 光线路保护英文全称：Optical Line Protection
+一般重要通讯线路都会有主用光纤或备用光纤，OLP负责在主用线路故障时自动切换到备用线路，条件允许时恢复主用线路
+
+DCI(Data Center Interconnect)中文：数据中心互联。它主要用于连接不同的数据中心。

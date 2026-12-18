@@ -151,3 +151,8 @@ CM:China Mobile(中国移动）
 集客：集团客户
 passive在通信领域强调的是网络中间的设备不需要外部电源来驱动工作
 GE LX	Gigabit Ethernet Long Wavelength	千兆以太网长波长光接口，实际上这里的长波长一般就是1310nm波长，传输距离为10km
+中国移动的 4A网络安全管控平台，其中的4A分别指：
+1. Account —— 账号管理（Account Management）
+2. Authentication —— 认证管理（身份认证）
+3. Authorization —— 授权管理（权限管理）
+4. Audit —— 安全审计（操作审计）记录用户进行了什么操作

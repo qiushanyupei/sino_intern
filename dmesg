@@ -1,0 +1,4 @@
+`dmesg` 是 **dmesg = display message**
+
+- 全称：**display message**
+- 作用：查看内核环形缓冲区里的系统日志（kernel messages）

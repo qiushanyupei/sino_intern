@@ -158,3 +158,4 @@ GE LX	Gigabit Ethernet Long Wavelength	千兆以太网长波长光接口，实�
 4. Audit —— 安全审计（操作审计）记录用户进行了什么操作
 VID 通常是 Voltage Identification（电压识别） 的缩写
 E810-C	Intel E810 系列以太网控制器
+linux中的d-bus（desktop bus）可以在不同进程间传递信号

@@ -186,7 +186,7 @@ TBCD = Telephony Binary Coded Decimal（电信二进制编码十进制）。它�
 GPSI(Generic Public Subscription Identifier)（通用公共用户标识）：通常可以理解为手机号
 CI 的英文全称是：Cell Identity，中文叫小区标识
 SIM 的英文全称是：Subscriber Identity Module中文名称：用户身份识别模块，通常指 SIM 卡。
-BMC 的英文全称是 Baseboard Management Controller，中文通常称为基板管理控制器。它是一种独立的硬件管理控制器，主要用于服务器或网络设备的带外管理（Out-of-Band Management）。BMC有独立的CPU，通过硬件总线直接管理其他硬件设备，独立于设备主CPU工作
+BMC 的英文全称是 Baseboard Management Controller，中文通常称为基板管理控制器。它是一种独立的硬件管理控制器，主要用于服务器或网络设备的带外管理（Out-of-Band Management）。BMC有独立的CPU，通过硬件总线直接管理其他硬件设备，独立于设备主CPU工作。iBMC是intelligent BMC，UBMC是unified BMC
 MQTT（Message Queuing Telemetry Transport，消息队列遥测传输协议）是一种轻量级的消息通信协议，主要用于物联网（IoT）、设备通信、实时数据传输等场景
 MQTT 采用的是一种叫作 发布/订阅（Publish/Subscribe） 的通信模式。
 它主要有三个角色：
@@ -225,3 +225,4 @@ Protocol ID	协议标识符	2 Byte
 MTBF:平均故障间隔时间（Mean Time Between Failures）
 WDM英文全称：Wavelength Division Multiplexing中文：波分复用。它的核心思想是：在同一根光纤中，使用不同波长的光，同时传输多路数据。
 PXE Server（预启动执行环境服务器，Preboot Execution Environment Server），似乎可以用来统一安装系统
+NIC：网络接口卡（network interface card）

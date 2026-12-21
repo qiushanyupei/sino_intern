@@ -156,3 +156,4 @@ GE LX	Gigabit Ethernet Long Wavelength	千兆以太网长波长光接口，实�
 2. Authentication —— 认证管理（身份认证）
 3. Authorization —— 授权管理（权限管理）
 4. Audit —— 安全审计（操作审计）记录用户进行了什么操作
+VID 通常是 Voltage Identification（电压识别） 的缩写

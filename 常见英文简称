@@ -226,3 +226,4 @@ MTBF:平均故障间隔时间（Mean Time Between Failures）
 WDM英文全称：Wavelength Division Multiplexing中文：波分复用。它的核心思想是：在同一根光纤中，使用不同波长的光，同时传输多路数据。
 PXE Server（预启动执行环境服务器，Preboot Execution Environment Server），似乎可以用来统一安装系统
 NIC：网络接口卡（network interface card）
+NF:network function

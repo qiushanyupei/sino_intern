@@ -1,0 +1,25 @@
+set fwd io
+设置 testpmd 的转发模式为 IO Forwarding（输入输出转发）。
+
+它的工作逻辑是：
+- 从 RX（接收队列）接收报文。
+- 将收到的报文直接转发到 TX（发送队列）。
+- 不对报文内容进行特殊处理。
+
+set xstats-hide-zero on
+设置是否隐藏值为 0 的扩展统计项。
+- on：隐藏统计值为 0 的项目。
+- off：显示所有统计项目，包括值为 0 的项目。
+这里的 Xstats 是 Extended Statistics（扩展统计信息）。
+
+set txpkts 1234
+设置 testpmd 主动发送报文时的报文长度。
+
+这里的 1234 表示 1234 Bytes。
+
+start tx_first
+启动 testpmd 的转发功能，并使用 tx_first 模式。
+
+这个模式比较特殊：
+- 启动时先主动发送报文。
+- 后续再进行正常的 RX/TX 转发处理。

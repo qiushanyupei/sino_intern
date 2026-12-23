@@ -1,0 +1,8 @@
+**PCIe 代际由 “单 Lane 原始传输速率” **
+代际	单 Lane 速率
+Gen1	2.5 GT/s
+Gen2	5 GT/s
+Gen3	8 GT/s
+Gen4	16 GT/s
+Gen5	32 GT/s
+Gen6	64 GT/s

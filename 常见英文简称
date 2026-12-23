@@ -227,3 +227,4 @@ WDM英文全称：Wavelength Division Multiplexing中文：波分复用。它的
 PXE Server（预启动执行环境服务器，Preboot Execution Environment Server），似乎可以用来统一安装系统
 NIC：网络接口卡（network interface card）
 NF:network function
+JBOD = Just a Bunch Of Disks(一组独立磁盘，其实就是简单磁盘模式，不参与RAID组合）

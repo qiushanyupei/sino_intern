@@ -231,3 +231,4 @@ JBOD = Just a Bunch Of Disks(一组独立磁盘，其实就是简单磁盘模式
 read ahead：预读（是否提前把后续可能需要的数据读入缓存）
 SSD	Solid State Drive	固态硬盘，一种存储设备
 NVMe	Non-Volatile Memory Express	面向非易失性存储设备的高速通信协议，一定是基于闪存的固态存储设备（SSD）所使用的协议
+BIT:built-in(内建）

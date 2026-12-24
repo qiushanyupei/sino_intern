@@ -8,5 +8,7 @@ ctrl+B+D退出
 tmux detach可以暂时退出
 exit可以直接杀掉当前session
 
+杀死指定session
+tmux kill-session -t session_name
 杀死除了当前tmux session外的其他session
 tmux kill-session -a

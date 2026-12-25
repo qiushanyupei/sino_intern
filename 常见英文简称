@@ -232,3 +232,5 @@ read ahead：预读（是否提前把后续可能需要的数据读入缓存）
 SSD	Solid State Drive	固态硬盘，一种存储设备
 NVMe	Non-Volatile Memory Express	面向非易失性存储设备的高速通信协议，一定是基于闪存的固态存储设备（SSD）所使用的协议
 BIT:built-in(内建）
+sata:- Serial Advanced Technology Attachment（串行高级技术附件）
+- **接口形态**：传统的扁平数据线 + 供电线，硬盘是 2.5 英寸机械盘 / 固态盘

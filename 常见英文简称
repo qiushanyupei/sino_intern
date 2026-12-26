@@ -233,3 +233,4 @@ SSD	Solid State Drive	固态硬盘，一种存储设备
 NVMe	Non-Volatile Memory Express	面向非易失性存储设备的高速通信协议，一定是基于闪存的固态存储设备（SSD）所使用的协议
 BIT:built-in(内建）
 VM：volume group卷组
+MSRP	Message Session Relay Protocol	消息会话中继协议

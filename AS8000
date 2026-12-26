@@ -1,3 +1,4 @@
 改BNC账密：
 串口执行以下命令
 ipmitool user set password 2 Admin@1111
+f0网口是对外网口，设置对外网口传文件进去

@@ -214,7 +214,7 @@ LLC	Logical Link Control	逻辑链路控制.是 IEEE 802.2 定义的数据链路
 - 标识上层使用的协议。
 - 提供一定的链路控制功能。
 LLC 报头通常由三个字段组成：
-字段	含义	长度
+字段	含义	长度    
 DSAP	目的服务访问点	1 Byte
 SSAP	源服务访问点	1 Byte
 Control	控制字段	1 Byte
@@ -232,5 +232,4 @@ read ahead：预读（是否提前把后续可能需要的数据读入缓存）
 SSD	Solid State Drive	固态硬盘，一种存储设备
 NVMe	Non-Volatile Memory Express	面向非易失性存储设备的高速通信协议，一定是基于闪存的固态存储设备（SSD）所使用的协议
 BIT:built-in(内建）
-sata:- Serial Advanced Technology Attachment（串行高级技术附件）
-- **接口形态**：传统的扁平数据线 + 供电线，硬盘是 2.5 英寸机械盘 / 固态盘
+VM：volume group卷组

@@ -1,1 +1,3 @@
-四个硬盘槽位都支持SATA,只有下面两个槽位支持NVme
+改BNC账密：
+串口执行以下命令
+ipmitool user set password 2 Admin@1111

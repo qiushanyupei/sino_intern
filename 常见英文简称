@@ -236,3 +236,4 @@ VM：volume group卷组
 MSRP	Message Session Relay Protocol	消息会话中继协议（它主要用于在通信双方已经建立的会话中传输即时消息内容，主要是文字内容）
 PVC 的英文全称仍然是 Polyvinyl Chloride（聚氯乙烯）。在欣诺是接口面板膜
 它是一种常见的塑料材料，可以制成薄膜，用于设备面板的文字印刷、接口标识和外观装饰。
+IE:Information Element 的缩写，中文叫作信息元素

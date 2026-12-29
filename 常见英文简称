@@ -241,3 +241,5 @@ GPIO 的英文全称是 General-Purpose Input/Output，中文叫 通用输入/�
 MES 的英文全称是 Manufacturing Execution System，中文叫制造执行系统，用来绑定生产时的设备信息
 SMT 的英文全称是 Surface Mount Technology，中文叫表面贴装技术。
 EVT 的英文全称是 Engineering Validation Test，中文通常叫工程验证测试。
+NPU	Neural Processing Unit	神经网络处理器，专门用于 AI 计算
+SMI	System Management Interface	系统管理接口

@@ -244,3 +244,4 @@ EVT 的英文全称是 Engineering Validation Test，中文通常叫工程验证
 NPU	Neural Processing Unit	神经网络处理器，专门用于 AI 计算
 SMI	System Management Interface	系统管理接口
 HBM = High Bandwidth Memory中文：高带宽内存。这是 NPU 非常重要的一项硬件资源。主要用于满足 AI 芯片的大规模数据读写需求
+DMI = Device Management Interface（设备管理接口）

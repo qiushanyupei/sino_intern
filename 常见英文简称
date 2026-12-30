@@ -59,7 +59,7 @@ diag 通常指diagnostic的英文缩写
 rc = Release Candidate，发布候选版，属于软件版本的一种标记，不是正式发布版
 compromise动词：损坏
 **LVM**：Logical Volume Manager中文：**逻辑卷管理器**
-EMC（Electromagnetic Compatibility，电磁兼容）
+EMC（Electromagnetic Compatibility，电磁兼容）,目的是验证设备在复杂电磁环境下能否正常工作，同时不会对周围其他设备造成过大的电磁干扰。
 NDA = Non‑Disclosure Agreement保密协议
 Medium‑density通常指Flash等存储芯片的存储密度
 CAN:Controller Area Network，控制器局域网,是一种串行通信总线，专为汽车、工业设备等嵌入式场景设计，用来让板子上多个单片机 / 控制器之间互相收发数据。
